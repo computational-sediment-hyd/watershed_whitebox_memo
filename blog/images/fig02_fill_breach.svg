@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="780" height="330">
+<style>
+text{font-family:'Noto Sans JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif;fill:#222;font-size:14px}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace;font-size:13px}
+.halo{paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round}
+</style>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+<marker id="arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6fb4"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62728"/></marker>
+<marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e8b57"/></marker>
+</defs>
+<rect width="780" height="330" fill="#fff"/>
+<text x="20.0" y="32.0" text-anchor="start" class="b">fill（埋め上げ）</text>
+<polygon points="30.0,100.0 160.0,200.0 185.0,135.0 215.0,135.0 240.0,215.0 350.0,240.0 350.0,280.0 30.0,280.0" fill="#efe6dc"/>
+<polygon points="75.5,135.0 160.0,200.0 185.0,135.0" fill="#f28e2b" fill-opacity=".55"/>
+<polyline points="30.0,100.0 75.5,135.0 215.0,135.0 240.0,215.0 350.0,240.0" fill="none" stroke="#1f6fb4" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="105.0" y="127.0" text-anchor="middle" class="s">広い平坦面</text>
+<text x="142.0" y="158.0" text-anchor="middle" class="b halo" style="font-size:13px">埋め上げ</text>
+<polyline points="30.0,100.0 160.0,200.0 185.0,135.0 215.0,135.0 240.0,215.0 350.0,240.0" fill="none" stroke="#8d6e63" stroke-width="2.5"/>
+<text x="200.0" y="102.0" text-anchor="middle" class="s">盛土</text>
+<text x="50.0" y="272.0" text-anchor="start" class="s">上流</text>
+<text x="340.0" y="272.0" text-anchor="end" class="s">下流</text>
+<text x="30.0" y="300.0" text-anchor="start" style="font-size:13px">・窪地を流出標高（盛土天端）まで埋める</text>
+<text x="30.0" y="320.0" text-anchor="start" style="font-size:13px">・平坦面では流向が定まらない</text>
+<text x="410.0" y="32.0" text-anchor="start" class="b">breach（切り下げ）</text>
+<polygon points="420.0,100.0 550.0,200.0 575.0,135.0 605.0,135.0 630.0,215.0 740.0,240.0 740.0,280.0 420.0,280.0" fill="#efe6dc"/>
+<polygon points="550.0,200.0 575.0,135.0 605.0,135.0 630.0,215.0" fill="#d62728" fill-opacity=".35"/>
+<polyline points="420.0,100.0 550.0,200.0 630.0,215.0 740.0,240.0" fill="none" stroke="#1f6fb4" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="590.0" y="122.0" text-anchor="middle" class="b" style="font-size:13px">切り下げ</text>
+<polyline points="420.0,100.0 550.0,200.0 575.0,135.0 605.0,135.0 630.0,215.0 740.0,240.0" fill="none" stroke="#8d6e63" stroke-width="2.5"/>
+<text x="590.0" y="102.0" text-anchor="middle" class="s">盛土</text>
+<text x="440.0" y="272.0" text-anchor="start" class="s">上流</text>
+<text x="730.0" y="272.0" text-anchor="end" class="s">下流</text>
+<text x="420.0" y="300.0" text-anchor="start" style="font-size:13px">・盛土を切って下流へ通す（カルバートに近い）</text>
+<text x="420.0" y="320.0" text-anchor="start" style="font-size:13px">・改変されるのは少数のセルだけ</text>
+<line x1="390" y1="20" x2="390" y2="320" stroke="#ddd"/>
+<line x1="560" y1="20" x2="590" y2="20" stroke="#8d6e63" stroke-width="2.5"/>
+<text x="596.0" y="25.0" text-anchor="start" class="s">元のDEM</text>
+<line x1="660" y1="20" x2="690" y2="20" stroke="#1f6fb4" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="696.0" y="25.0" text-anchor="start" class="s">処理後</text>
+</svg>

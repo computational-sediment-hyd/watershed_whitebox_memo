@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 1015" width="780" height="1015">
+<style>
+text{font-family:'Noto Sans JP','Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif;fill:#222;font-size:14px}
+.s{font-size:12px;fill:#555}
+.b{font-weight:bold}
+.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace;font-size:13px}
+.halo{paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round}
+</style>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+<marker id="arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6fb4"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62728"/></marker>
+<marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e8b57"/></marker>
+</defs>
+<rect width="780" height="1015" fill="#fff"/>
+<rect x="215.0" y="40" width="230" height="40" rx="20" fill="#f3f6f9" stroke="#7a8a99"/>
+<text x="330.0" y="66.0" text-anchor="middle" class="m">DEMタイル（5m / 10m）</text>
+<line x1="330" y1="80" x2="330" y2="138" stroke="#555" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="344.0" y="115.0" text-anchor="start" class="m" style="fill:#1f6fb4">GDAL：変換・モザイク・投影</text>
+<text x="30.0" y="115.0" text-anchor="start" class="b">1. 前処理</text>
+<rect x="215.0" y="140" width="230" height="40" rx="20" fill="#f3f6f9" stroke="#7a8a99"/>
+<text x="330.0" y="166.0" text-anchor="middle" class="m">dem.tif</text>
+<line x1="330" y1="180" x2="330" y2="238" stroke="#555" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="344.0" y="215.0" text-anchor="start" class="m" style="fill:#1f6fb4">fill_burn</text>
+<text x="30.0" y="215.0" text-anchor="start" class="b">2. 焼き込み</text>
+<rect x="215.0" y="240" width="230" height="40" rx="20" fill="#f3f6f9" stroke="#7a8a99"/>
+<text x="330.0" y="266.0" text-anchor="middle" class="m">dem_burn.tif</text>
+<line x1="330" y1="280" x2="330" y2="338" stroke="#555" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="344.0" y="315.0" text-anchor="start" class="m" style="fill:#1f6fb4">breach_depressions_least_cost</text>
+<text x="30.0" y="315.0" text-anchor="start" class="b">3. 窪地処理</text>
+<rect x="215.0" y="340" width="230" height="40" rx="20" fill="#f3f6f9" stroke="#7a8a99"/>
+<text x="330.0" y="366.0" text-anchor="middle" class="m">dem_hyd.tif</text>
+<line x1="330" y1="380" x2="330" y2="438" stroke="#555" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="344.0" y="415.0" text-anchor="start" class="m" style="fill:#1f6fb4">d8_pointer</text>
+<text x="30.0" y="415.0" text-anchor="start" class="b">4. 流向</text>
+<rect x="215.0" y="440" width="230" height="40" rx="20" fill="#f3f6f9" stroke="#7a8a99"/>
+<text x="330.0" y="466.0" text-anchor="middle" class="m">d8.tif</text>
+<line x1="330" y1="480" x2="330" y2="538" stroke="#555" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="344.0" y="515.0" text-anchor="start" class="m" style="fill:#1f6fb4">d8_flow_accumulation</text>
+<text x="30.0" y="515.0" text-anchor="start" class="b">4. 集水量</text>
+<rect x="215.0" y="540" width="230" height="40" rx="20" fill="#f3f6f9" stroke="#7a8a99"/>
+<text x="330.0" y="566.0" text-anchor="middle" class="m">fac.tif</text>
+<line x1="330" y1="580" x2="330" y2="638" stroke="#555" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="344.0" y="615.0" text-anchor="start" class="m" style="fill:#1f6fb4">extract_streams</text>
+<text x="30.0" y="615.0" text-anchor="start" class="b">5. 河道抽出</text>
+<rect x="215.0" y="640" width="230" height="40" rx="20" fill="#f3f6f9" stroke="#7a8a99"/>
+<text x="330.0" y="666.0" text-anchor="middle" class="m">streams.tif</text>
+<line x1="330" y1="680" x2="330" y2="738" stroke="#555" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="344.0" y="715.0" text-anchor="start" class="m" style="fill:#1f6fb4">jenson_snap_pour_points</text>
+<text x="30.0" y="715.0" text-anchor="start" class="b">6. 流出点</text>
+<rect x="215.0" y="740" width="230" height="40" rx="20" fill="#f3f6f9" stroke="#7a8a99"/>
+<text x="330.0" y="766.0" text-anchor="middle" class="m">outlets_snap.shp</text>
+<line x1="330" y1="780" x2="330" y2="838" stroke="#555" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="344.0" y="815.0" text-anchor="start" class="m" style="fill:#1f6fb4">watershed</text>
+<text x="30.0" y="815.0" text-anchor="start" class="b">7. 流域分割</text>
+<rect x="215.0" y="840" width="230" height="40" rx="20" fill="#f3f6f9" stroke="#7a8a99"/>
+<text x="330.0" y="866.0" text-anchor="middle" class="m">ws.tif</text>
+<line x1="330" y1="880" x2="330" y2="938" stroke="#555" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="344.0" y="915.0" text-anchor="start" class="m" style="fill:#1f6fb4">raster_to_vector_polygons</text>
+<rect x="215.0" y="940" width="230" height="40" rx="20" fill="#f3f6f9" stroke="#7a8a99"/>
+<text x="330.0" y="966.0" text-anchor="middle" class="m">ws.shp</text>
+<text x="30.0" y="966.0" text-anchor="start" class="b">8. 検証</text>
+<rect x="540" y="170" width="200" height="40" rx="6" fill="#fff8ec" stroke="#f28e2b"/>
+<text x="640.0" y="195.0" text-anchor="middle" class="m">streams_ref.shp</text>
+<text x="640.0" y="226.0" text-anchor="middle" class="s">河川中心線（焼き込み用）</text>
+<line x1="540" y1="190" x2="334" y2="190" stroke="#f28e2b" stroke-width="1.4" stroke-dasharray="5 3"/>
+<circle cx="330" cy="190" r="3.5" fill="#f28e2b"/>
+<rect x="540" y="670" width="200" height="40" rx="6" fill="#fff8ec" stroke="#f28e2b"/>
+<text x="640.0" y="695.0" text-anchor="middle" class="m">outlets.shp</text>
+<text x="640.0" y="726.0" text-anchor="middle" class="s">流出点（GISで手作業）</text>
+<line x1="540" y1="690" x2="334" y2="690" stroke="#f28e2b" stroke-width="1.4" stroke-dasharray="5 3"/>
+<circle cx="330" cy="690" r="3.5" fill="#f28e2b"/>
+<path d="M215.0,460 H175.0 V790 H326" fill="none" stroke="#1f6fb4" stroke-width="1.4" stroke-dasharray="5 3"/>
+<circle cx="330" cy="790" r="3.5" fill="#1f6fb4"/>
+<text x="167.0" y="625.0" text-anchor="middle" class="s" transform="rotate(-90 167.0 625)">d8.tif も使う</text>
+<rect x="540" y="930" width="26" height="16" rx="8" fill="#f3f6f9" stroke="#7a8a99"/>
+<text x="576.0" y="943.0" text-anchor="start" class="s">生成されるファイル</text>
+<rect x="540" y="956" width="26" height="16" rx="3" fill="#fff8ec" stroke="#f28e2b"/>
+<text x="576.0" y="969.0" text-anchor="start" class="s">自分で用意するファイル</text>
+<text x="540.0" y="995.0" text-anchor="start" class="m" style="fill:#1f6fb4">watershed</text>
+<text x="622.0" y="995.0" text-anchor="start" class="s">WhiteboxTools のツール</text>
+</svg>
