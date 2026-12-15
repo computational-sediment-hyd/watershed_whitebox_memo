@@ -3,6 +3,7 @@ marp: true
 class: invert
 math: mathjax
 paginate: true
+footer: "https://computational-sediment-hyd.hatenablog.jp/"
 style: |
   section {
     padding-top: 24px;             /* タイトル上端の位置 */
